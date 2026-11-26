@@ -27,7 +27,7 @@ Singleton {
     readonly property bool rightBubble: TimerData.running
 
     readonly property date now: clock.date
-    readonly property string clockText: Qt.formatDateTime(clock.date, "HH:mm")
+    readonly property string clockText: Qt.formatDateTime(clock.date, "hh:mm AP")
     readonly property string dateText: Qt.formatDateTime(clock.date, "ddd d")
 
     SystemClock {
